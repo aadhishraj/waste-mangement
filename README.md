@@ -72,21 +72,6 @@ No additional setup or installation is required.
 
 ---
 
-## 📸 Screenshots
-
-### Home Page
-
-![Home](screenshots/home.png)
-
-### About Section
-
-![About](screenshots/about.png)
-
-### Registration Page
-
-![Register](screenshots/register.png)
-
----
 
 ## 🌟 Future Enhancements
 
